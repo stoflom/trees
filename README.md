@@ -16,7 +16,7 @@ This builds the Angular frontend and starts the Deno backend on port **5002**. T
 |-----------|-------------|
 | `SARTrees` | Perl scripts for parsing and loading tree data into MongoDB |
 | `TreesBackend` | Deno/Express/Mongoose REST API (port 5002) |
-| `TreesFrontend` | Angular 21 frontend |
+| `TreesFrontend` | Angular frontend |
 | `tree-descriptions` | Tree description utilities |
 
 ## Versioning
